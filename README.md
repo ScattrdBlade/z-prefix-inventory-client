@@ -2,8 +2,9 @@
 
 React front end for the Inventory Manager app. Inventory managers can create an account, log in, and add, edit and delete their items. Visitors can browse every item without logging in.
 
-- Live site: _add link_
-- API repo: _add link_
+- Live site: https://z-prefix-inventory.onrender.com
+- Deployed API: https://z-prefix-inventory-server.onrender.com
+- API repo: https://github.com/ScattrdBlade/z-prefix-inventory-api
 
 The API is on a free host, so the first load can take about a minute while it wakes up.
 
