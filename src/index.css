@@ -1,0 +1,36 @@
+body {
+  background: white;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav .brand {
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
